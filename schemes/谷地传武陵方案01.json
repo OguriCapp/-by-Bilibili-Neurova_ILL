@@ -1,0 +1,108 @@
+{
+  "name": "谷地传武陵2.0",
+  "steps": [
+    {
+      "position": [
+        299,
+        349
+      ],
+      "key": null,
+      "delay": 1000,
+      "enabled": true
+    },
+    {
+      "position": [
+        381,
+        562
+      ],
+      "key": "ctrl",
+      "delay": 1000,
+      "enabled": true
+    },
+    {
+      "position": [
+        914,
+        334
+      ],
+      "key": null,
+      "delay": 1000,
+      "enabled": true
+    },
+    {
+      "position": [
+        931,
+        576
+      ],
+      "key": null,
+      "delay": 1000,
+      "enabled": true
+    },
+    {
+      "position": [
+        1450,
+        998
+      ],
+      "key": null,
+      "delay": 2500,
+      "enabled": true
+    },
+    {
+      "position": [
+        1638,
+        316
+      ],
+      "key": null,
+      "delay": 1000,
+      "enabled": true
+    },
+    {
+      "position": [
+        1203,
+        494
+      ],
+      "key": "ctrl",
+      "delay": 1000,
+      "enabled": true
+    },
+    {
+      "position": [
+        987,
+        334
+      ],
+      "key": null,
+      "delay": 1000,
+      "enabled": true
+    },
+    {
+      "position": [
+        1146,
+        760
+      ],
+      "key": null,
+      "delay": 1000,
+      "enabled": true
+    },
+    {
+      "position": [
+        1544,
+        992
+      ],
+      "key": null,
+      "delay": 2500,
+      "enabled": true
+    },
+    {
+      "position": [
+        1654,
+        315
+      ],
+      "key": null,
+      "delay": 1000,
+      "enabled": true
+    }
+  ],
+  "loop_count": 1,
+  "loop_interval": 1000,
+  "loop_enabled": false,
+  "stop_key": "f9"
+}

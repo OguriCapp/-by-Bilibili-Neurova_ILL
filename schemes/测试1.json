@@ -1,0 +1,27 @@
+{
+  "name": "测试1",
+  "steps": [
+    {
+      "position": [
+        1112,
+        429
+      ],
+      "key": null,
+      "delay": 1000,
+      "enabled": true
+    },
+    {
+      "position": [
+        677,
+        733
+      ],
+      "key": null,
+      "delay": 1000,
+      "enabled": true
+    }
+  ],
+  "loop_count": 1,
+  "loop_interval": 1000,
+  "loop_enabled": false,
+  "stop_key": "f9"
+}
